@@ -1,3 +1,3 @@
 Welcome to the stm32-nano wiki!
-
+[Getting started with stm32-nano](https://github.com/HoangViet93/stm32-nano/wiki/Getting-started-with-stm32-nano)
 [Setup ubuntu virtual machine](https://github.com/HoangViet93/stm32-nano/wiki/Setup-Ubuntu-VM-on-window)
