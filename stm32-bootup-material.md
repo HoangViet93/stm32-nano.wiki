@@ -86,7 +86,8 @@ start:
 stop:   b stop
 ```
 * object file
-this file store symbol (start, stop and variable) and they address, data section ...
+this file store symbol (start, stop and variable) and they address, data section ... You will see 2 separate section data below. Variables take 4bytes each and increase consecutively.
+
 ````
 vietht@ubuntu:~/project/test$ arm-none-eabi-objdump -t main.o
 
@@ -108,7 +109,7 @@ http://www.bravegnu.org/gnu-eprog/lds.html
 ````
 arm-none-eabi-ld -T<linker script> -o main.elf main.o
 ````
-* Now cut-off additional information (symbol info, data section info ...) in elf file to build binary file for load to stm32 flash 
+* Now cut-off additional information (symbol info, data section info ...) in elf file to build binary file for load to stm32 flash. 
 
 >A file in binary format contains consecutive bytes from a specific memory address. No other additional information is >stored in the file. This is convenient for Flash programming tools, since all that has to be done when programming is to >copy each byte in the file, to consecutive address starting from a specified base address in memory.
 
