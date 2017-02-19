@@ -3,9 +3,9 @@
 * [Xshell 5](https://www.netsarang.com/products/xsh_overview.html)
 * [Ubuntu 16.04](https://www.ubuntu.com/download/desktop)
 
-# Step by Step
+# Setup
 ## Step 1 <br \>
-Create new virtual machine using ubuntu 16.04 image.
+Create new virtual machine using ubuntu 16.04 image. In my case username is vietht and computer name is ubuntu
 ## Step 2 <br \>
 Open ubuntu vm terminal and install ssh and samba
 ````
@@ -35,3 +35,4 @@ lo        Link encap:Local Loopback
           RX bytes:21996 (21.9 KB)  TX bytes:21996 (21.9 KB)
 ````
 local ip address of ubuntu vm is 192.168.110.130. Now open Xshell and ssh to this address
+![xshell](https://lh3.googleusercontent.com/pjtSjfUWyFOv9omnd9dCPfTsW_ssW91oHhYHTB3-4SDonVTgVbAMNsCeiaUZyDkpAhYGe4fLoiXujyi_nbRxyfAK7Jewmn8PhcRDQbkiiqFo3MwHpieAg8fu43A725I4NMuuEqaD6FLLdigg_yu0Fh9pJdwkUZ0RRHM4HpfUlK0a_l7EeLmq7k3S4QbatF-jm-N1v5nkNXoOdHZOn7ycF-4W230zW2lr0K1tZB06CeN4fHMhrAA9bYl-CVK1osXzuBE3tpkLQa7V81dfSr9vW2vnOmJLvCWooxxaK3MPVCKhbHDTZwAP-bIQCbtd0IrBhzuJz7fkhKW9eVnIdcEyOTGcRx_aSGbdIGuZd17Rwp81_ncutb5T8qspikyhvJfCgUmKv78nIOgyGCd4MI3p692SzfzXoAMbmNPvkhvYrH7lKcExlPC7CFn2gDpykLLhL-sPXh__X9RrKKWO0aYvUI8KFWGD_H8BZHP6zQjeJcGOBAEttgF41bNe76Ke3ANNb7Bhx2UWq6c9G0ejT8o_89PRn89lZNomgHl9gGFm8zVbiCd6o1hYNadsnA38toZuEvs_JHUshfBt0W9Y6_j9VazGftx8kiD8oCSbEBpHL2D08THVsGOy=w1235-h672-no)
