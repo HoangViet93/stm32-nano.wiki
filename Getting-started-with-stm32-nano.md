@@ -7,3 +7,7 @@ At first, You need ubuntu VM machine for build environment checkout this [tut](h
 sudo apt-get install git
 git clone https://github.com/HoangViet93/stm32-nano.git
 ````
+Now you need some necessary tool to build and flash to stm32.
+````
+sudo apt-get install openocd
+````
