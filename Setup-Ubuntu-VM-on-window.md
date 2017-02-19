@@ -80,4 +80,4 @@ Next step is fills samba username and password we create before to credential ma
 ![folder](https://lh3.googleusercontent.com/vxRNFRLHp2EP72kz2xON3UUbQ_YUK2oStk2-nVLWg0EdVvA6pjc-VmTabuauAlCZNmkdkHRRoqiz54U2M-JI974XoQeczqoyxT2ADnN_gdEf4XdBsCm2BgRCvRodhhbfdX4K13dpNXQVoFfWX-MwejwTdHLOgOqP6a5qcWz_uDgGbHJ5aGVKEZjxnyiQau_ucPUD1K5zj6y5Xjj2uTf7GvP4E_RdwQvyXqhkXqCvPSRqawea4wFrrjMJUAP-L5U2CwDIxsEioGRqkUBtFDSl4I7mlfPqBYB5mWQkm0eLBQcKaF-5KMDeE2p0tfahVecd41Qs088vLFnYrt3g1b9EoLMlVvXkpboWRGwEMyz1g5d8euDjSiy00qs1RHuhfWKDXHTodL8XNtLYWO0GSCOjsfgZuwehbiNDhibMDOFa5yK0impzbCV4w2k_ID6i4EJLtGTGESX1PwogwDcYb9Pnl-UNEGxtTVWCi-0upx_z_5OjFV1WLvVZcPjkVPs6A16VGEOvOln3dbisVLjf1PAsnlMyMgQuAOWgFwqbf4LUhEXLHEuKpSk7nOmnAYQEURidUWV1RfbduO19B5bVHp4tN2rgoroSOLDjEooNVim8q09-TAb2WjYe=w592-h255-no)
 
 #Conclusion
-After setup ssh remote access and samba share folder. We have all right to control ubuntu vm in window without touch to vmware and we can set it run on background
+After setup ssh remote access and samba share folder. We have all right to control ubuntu vm in window without touch to vmware and we can set it run on background.
