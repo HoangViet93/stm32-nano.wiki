@@ -47,7 +47,9 @@ Look at here http://www.bravegnu.org/gnu-eprog/hello-arm.html <br \>
 |arm-none-eabi-objdump|dump symbol table in object file|
 |arm-none-eabi-ld|gnu linker, use to link all file in project to generate elf|
 |arm-none-eabi-size|output size of program with data,code,bss... section|
-To illustrates purpose of these program let see the build flow <br \>
+
+To illustrates purpose of these program let see the build flow. These code snippet below **just a psuedo code**<br \>
+
 ![buildflow](https://lh3.googleusercontent.com/i_GwrEUB5cLTvwee6dGCUB4_k8C59CI5XFKrnF-4MduOejoB_TtSebnU77xHBLRmGxl3uxNGBDQkntatO6kmcPVsah8qcVmMiyyC4MmqJwMx0U6peyPs2sQjv13jF90U3_ZHPxRQZWWdtnSrHtGD96W_2bhMUWVVhgmX29EqNeYd_wov03V3hirqkQAWLXtfkUPi2QjlfviG8fFUwB74eRy4jNcQKsGdRXsiwgfwRJYUYRmlHLhrIXp94rOGI-oE843iGLEsbNNCPFZZ1iVOxvVKqhorfSn8vySrmguamJOovu8MLELhycg5G-bxKym_1tW3BvkD0oCfD7tVGQ__tedwTJMJOT-Ly7MD8r6QtVpec3pIppatz5BZPfaamEH5YGDjhmfmWvg99nmXygIrfDd8n20SNADXWzZdZd_sHt8COyhkRQNKfDblkPRUbO5kUPH955d1aY5Htpv7Cq8OH4VHHqEF21La_n7o5_MIB6lmvIEAjQ06ztEOeqvxmwRyVTsWzqIOZZ8mZ2TJOIqCNHjBVO0a0MoafP02my0ycWRNyls4wD0-X_rgpQA-4FbslDIN3wI4x-en98PULzM8tH5sxvlQdb51bcRktBboWQikvcTd9zBt=w279-h514-no) <br \>
 * C source file
 ```c
