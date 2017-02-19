@@ -3,7 +3,7 @@
   * [Step 1](#step-1-)
   * [Step 2](#step-2-)
   * [Step 3](#step-3-)
-- [Conclusion](#Conclusion)
+- [Conclusion](#conclusion)
 
 # Prepare
 * [VMware workstation 12](https://tinhte.vn/threads/download-vmware-workstation-12-pro-full-key-phan-mem-tao-may-ao-tot-nhat-2015.2507243/)
