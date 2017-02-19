@@ -1,3 +1,8 @@
+## Content
+* [Prepare](#Prepare)
+* [Setup](#Setup) 
+* [Step 1](##Step 1)
+
 # Prepare
 * [VMware workstation 12](https://tinhte.vn/threads/download-vmware-workstation-12-pro-full-key-phan-mem-tao-may-ao-tot-nhat-2015.2507243/)
 * [Xshell 5](https://www.netsarang.com/products/xsh_overview.html)
