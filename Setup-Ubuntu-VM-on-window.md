@@ -20,7 +20,7 @@ sudo apt-get install ssh
 sudo apt-get install samba
 sudo apt-get install vim
 ````
-## Step 2 <br \>
+## Step 2 
 In this step we will setup remote access to ubuntu vm through ssh. Get ip address of ubuntu vm
 ````
 vietht@ubuntu:~$ ifconfig
@@ -46,7 +46,7 @@ local ip address of ubuntu vm is 192.168.110.130. Now open Xshell and ssh to thi
 ````
 ssh vietht@192.168.110.130
 ````
-## Step 3 <br \>
+## Step 3 
 Now setup samba to sharing file between window and ubuntu vm. Adding new user vietht to samba and setup password for it.
 ````
 vietht@ubuntu:~$ sudo smbpasswd -a vietht
