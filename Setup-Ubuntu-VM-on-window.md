@@ -1,8 +1,8 @@
 - [Prepare](#prepare)
 - [Setup](#setup)
-  * [Step 1](#step-1--br---)
-  * [Step 2](#step-2--br---)
-  * [Step 3](##Step 3)
+  * [Step 1](#step-1-)
+  * [Step 2](#step-2-)
+  * [Step 3](##step-3-)
 - [Conclusion](#Conclusion)
 
 # Prepare
