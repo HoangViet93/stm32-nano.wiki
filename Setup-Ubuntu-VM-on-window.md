@@ -11,7 +11,7 @@
 * [Ubuntu 16.04](https://www.ubuntu.com/download/desktop)
 
 # Setup
-## Step 1 <br \>
+## Step 1 
 Create new virtual machine using ubuntu 16.04 image. In my case username is vietht and computer name is ubuntu.
 After install Open ubuntu vm terminal and install ssh, samba and vim.
 ````
