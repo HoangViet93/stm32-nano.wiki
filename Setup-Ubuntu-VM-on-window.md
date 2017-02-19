@@ -54,7 +54,7 @@ New SMB password:
 Retype new SMB password:
 Added user vietht.
 ````
-Next open smb.conf and adding new share folder. In this case we will share all vietht folder.
+Next open `smb.conf` and adding new share folder. In this case we will share all vietht folder.
 ````
 sudo vim /etc/samba/smb.conf
 ````
@@ -72,7 +72,7 @@ service smbd restart
 Next step is setup mapping network folder in window(10)
 ![mapdrive](https://lh3.googleusercontent.com/ZuQzTvdOpeYBwBEoj_g41_m8NeeOHVd_TRVyuegksx6sWCQP7O9umXfUfCDXm2LMyfZPwFQuDnaizqF7UaDlvjPyVGrdsBZ1itOe8tRlKqXLBzXevYSXY63haoxkEzXQ2KyYKl7YdNO4eaPzV763TO3DvquTjobg831gXOqjhpkb4ZqgHYHsKOefNToDd1EDNxftPIfWhaD-BDr5MJFrqinJqw8lhv1exMeIwciej83xFTGdNdzfTXGCE3zgSHqOQKRMJ2fQ0TzoSSg_fpg_owzCpEG5vdXLdvwey8wrrPYveSngWgqyll3RG2ofCVoDros3ZhACqI844wISrOz4250PrrsULZfkMe4UeuG5ZTtkMU5VbwAg7OvrVf14meIdHCGhvlMChxsxWQBUFJAxyfrTeVZrraNKHsoIL0N_6mUKw9Wj997PzhoEknFIQntvw9AcTpGgJMg5HvGlRa42C_xeq_Tz_SKxyfEAXtv6qwZizkc12n60hUZJtkJl2wdUoHxEVQlY6y8i4i7gwQ7ITPDYpZS_XYtg3j-BYL7nXIw98ak_aUfYmSD9PmKY1nFvJN8yFEKCQPZAK03VOHkmRHXJVwtzsvoSkWno6f6oxwXOxcA3D_3o=w611-h177-no) <br \>
 
-Click on **Map network drive** and access to ip address of ubuntu vm with folder name is [vietht] in `smb.conf` file
+Click on **Map network drive** and access to ip address of ubuntu vm with folder name is `[vietht]` in `smb.conf` file
 
 ![ipfolder](https://lh3.googleusercontent.com/Ky0TF3LUyEr7-FKbwtqa5EF8uIlDdcwm-wOKxd-D0r8EEaWtpFKtqgFlrig3I8nGMgUlroM9PGYH_zQaOPQwLXWLhKlyHOx5THMrVtRqf6_2cmXi67CrmP9i4lcdHuIOX2EPA50AMnJZtUHmCqemH5wAMIunDNg1P-ygPz_39-DVbmLAXUBubtFQ2uv6zEzyEOvCdcfP9EafxlM1nVJwWBNvZyrHjvm23iPfUGIwyZ52okfG24hA4EGpZWggX3cX59C7R4EOc3kfJ13FuA-gAxvJEo8JpTUbRq-s5VjELBFvp2MXuBcUMOkRazrmC-gjMkPXtevxobmoJFJRv5bSb1ETy4drzX8us_lQqhAAM_t4Ss-fL0-T92hoBhRCovqzpvxQNW_V3PNbdtuK1gc5XeUiBrxoQmB_6m-7QPpo5d6TT-HrknxeFb69eoBeU1qKCQEC3QbPgD-f_JRrO9PWp7wrxRnhucI2eIg02eRuZsGHUHyRQ37xrpgujJ48EAGfVhGyAdtjtu9ajdaFwCzNfRECuh346z20GVZvorO8BglrEiqJ4CjArCS-gmDsWHRa3OFWrV3_20w3mxVu8v_Js-hE8kTumQYgy75_o9tCT2NUMYOb9WFx=w612-h452-no)
 
