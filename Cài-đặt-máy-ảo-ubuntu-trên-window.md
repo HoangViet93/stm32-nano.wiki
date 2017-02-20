@@ -1,5 +1,5 @@
 # Why
-Để compile stm32-nano ta cần linux build-environment để biên dịch source code. Sử dụng VMware để cài máy ảo, share dữ liệu lên window và remote access thông qua ssh là cách đơn giản để có linux build-environment trên window.
+Để compile stm32-nano ta cần linux build-environment để biên dịch source code. Sử dụng vmware để cài máy ảo, share dữ liệu lên window và remote access thông qua ssh là cách đơn giản để có linux build-environment trên window.
 
 # Chuẩn bị
 * [VMware workstation 12](https://tinhte.vn/threads/download-vmware-workstation-12-pro-full-key-phan-mem-tao-may-ao-tot-nhat-2015.2507243/)
@@ -50,6 +50,11 @@ lo        Link encap:Local Loopback
 
 ````
 ssh vietht@192.168.110.130
+````
+
+Đôi khi ta không thể ssh tới địa chỉ này và xshell thì đơ luôn. Chỉ cần mở máy ảo và restart ssh daemon.
+````
+sudo service ssh restart
 ````
 
 ## Share file giữa máy ảo và window 
