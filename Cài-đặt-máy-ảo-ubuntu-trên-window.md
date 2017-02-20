@@ -1,11 +1,3 @@
-- [Why](#Why)
-- [Chuẩn bị](#Chuẩn bị)
-- [Setup](#setup)
-  * [Step 1](#step-1)
-  * [Step 2](#step-2)
-  * [Step 3](#step-3)
-- [Conclusion](#conclusion)
-
 # Why
 Để compile stm32-nano ta cần linux build-environment để biên dịch source code. Sử dụng VMware để cài máy ảo, share dữ liệu lên window và remote access thông qua ssh là cách đơn giản để có linux build-environment trên window.
 
