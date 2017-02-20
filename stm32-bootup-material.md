@@ -117,4 +117,5 @@ arm-none-eabi-ld -T<linker script> -o main.elf main.o
 arm-none-eabi-objcopy -O binary main.elf main.bin
 ````
 
+continue...
 
