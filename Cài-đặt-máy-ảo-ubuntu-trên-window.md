@@ -24,7 +24,7 @@ sudo apt-get install samba
 sudo apt-get install vim
 ````
 ## Remote access tới máy ảo ubuntu 
-Ở bước này ta sẽ access tới máy ảo dùng ssh ubuntu thông qua mạng LAN (máy ảo và máy thật chung LAN).Ta cần lấy địa chỉ ip của máy ảo. Có 2 interface(card mạng) lo là card loopback có địa chỉ localhost nên ta lấy địa chỉ của interface ens33.
+Ở bước này ta sẽ access tới máy ảo dùng ssh ubuntu thông qua mạng LAN (máy ảo và máy thật chung LAN). Ta cần lấy địa chỉ ip của máy ảo. Có 2 interface(card mạng) lo là card loopback có địa chỉ localhost nên ta lấy địa chỉ của interface ens33.
 
 ````
 vietht@ubuntu:~$ ifconfig
